@@ -1,0 +1,9 @@
+torch
+torchvision
+pandas
+numpy
+pillow
+streamlit>=1.23.0
+scikit-learn
+matplotlib
+altair<5
